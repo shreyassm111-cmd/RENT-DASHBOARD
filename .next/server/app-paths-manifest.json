@@ -1,0 +1,6 @@
+{
+  "/page": "app/page.js",
+  "/floors/floor2/page": "app/floors/floor2/page.js",
+  "/floors/floor1/page": "app/floors/floor1/page.js",
+  "/floors/floor3/page": "app/floors/floor3/page.js"
+}
